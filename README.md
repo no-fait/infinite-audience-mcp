@@ -11,6 +11,7 @@
 [Full documentation](https://docs.infiniteaudience.ai/agents/mcp/) · [Support](https://infiniteaudience.ai/contact) · [Privacy](https://nofait.ai/privacy) · [Service terms](https://nofait.ai/terms)
 
 [![Infinite Audience MCP on AI Agents Listing](https://aiagentslisting.com/infinite-audience-mcp/badge.svg)](https://aiagentslisting.com/mcp/infinite-audience-mcp)
+[![Infinite Audience MCP connector](https://glama.ai/mcp/connectors/io.github.no-fait/infinite-audience/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.no-fait/infinite-audience)
 
 ## Authentication and usage
 
